@@ -1,0 +1,18 @@
+node_modules
+dist
+.env
+.env.local
+.env.*.local
+*.local
+
+# Editor
+.vscode
+.idea
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code internal
+.claude/memory/
